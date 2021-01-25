@@ -10,5 +10,4 @@ Welcome to the status updates page! Here I will list the major accomplishments o
 * Began bathroom scene with a few static sprites that may become interactive later
 * Worked on research for carbon values of items for bathroom and kitchen
 ### Next 2 weeks
-1. Bathroom interactive items
-1. Interactive bags for kitchen
+[Interactive bathroom milestone](https://github.com/EmilyRagan/senior-project/milestone/7)
