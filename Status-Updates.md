@@ -9,3 +9,6 @@ Welcome to the status updates page! Here I will list the major accomplishments o
 * Created static sprites for displaying items that aren't part of the background but aren't interactive (but may become interactive later)
 * Began bathroom scene with a few static sprites that may become interactive later
 * Worked on research for carbon values of items for bathroom and kitchen
+### Next 2 weeks
+1. Bathroom interactive items
+1. Interactive bags for kitchen
