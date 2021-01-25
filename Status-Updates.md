@@ -2,6 +2,7 @@
 Welcome to the status updates page! Here I will list the major accomplishments of every 2-week period. The first update encompasses everything since the end of last semester.
 
 ## February 8
+### Last 2 weeks
 * Research and updated carbon values for existing items in outdoor scene
 * Added range to kitchen scene, options for gas vs electric
 * Added a size multiplier for displaying sprites to be able to take up more screen real estate without taking up more sprite space
